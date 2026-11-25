@@ -44,6 +44,7 @@ redirect_from:
       <li class="entry">
         <span class="entry__when t-value">Sep 2021 – Jun 2025</span>
         <span class="entry__main">Bachelor of Business Administration in Information Management, National Taiwan University</span>
+        <span class="entry__sub">Director of Activities, Departmental Student Association</span>
       </li>
     </ul>
   </section>
@@ -54,7 +55,7 @@ redirect_from:
       <li class="entry">
         <span class="entry__when t-value">arXiv:2609.39852</span>
         <span class="entry__main"><a href="https://arxiv.org/abs/2609.39852" target="_blank" rel="noopener">Pitch Smoothing Using Relative Interval Networks</a></span>
-        <span class="entry__sub">Chin-Yun Yu, Chi-Jen Peng, Li Su and György Fazekas · 2026</span>
+        <span class="entry__sub">Chin-Yun Yu, Chi-Jen Peng, Li Su and György Fazekas · 2026 · <a href="https://github.com/iamycy/rin" target="_blank" rel="noopener">code</a></span>
       </li>
     </ul>
   </section>
@@ -89,6 +90,7 @@ redirect_from:
         <li class="entry">
           <span class="entry__when t-value">Jun 2026 – Sep 2026</span>
           <span class="entry__main">AI &amp; Robotics Intern, <a href="https://learningrobots.ai">Learning Robots</a>, Paris</span>
+          <span class="entry__sub">Shipped AlphAI V2, the company's second-generation robot, to production, building its firmware and control software from scratch.</span>
         </li>
         <li class="entry">
           <span class="entry__when t-value">Oct 2024 – Feb 2026</span>
