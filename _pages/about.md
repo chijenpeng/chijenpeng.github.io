@@ -14,7 +14,7 @@ redirect_from:
         <p>Hello, I'm Chi-Jen Peng.</p>
         <p>I am a master's student in Information Management at National Taiwan University.</p>
         <p>My research interests are music information retrieval and generative models for music and audio.</p>
-        <p>I love <a href="/music/">heavy music</a>. Sometimes I build <a href="/plugins/">audio plugins</a> for fun, mostly for myself and partly to burn through my AI coding tokens.</p>
+        <p>I love <a href="/music/">heavy music</a>. Sometimes I (vibe)code <a href="/plugins/">audio plugins</a> for fun, mostly for myself and partly to burn through my AI coding tokens.</p>
       </div>
       <div class="intro__rows">
         <ul class="opt-row t-label">
@@ -38,12 +38,12 @@ redirect_from:
     <ul class="entries">
       <li class="entry">
         <span class="entry__when t-value">Sep 2025 – Jun 2027<br>(expected)</span>
-        <span class="entry__main">Master of Management in Information Management, National Taiwan University</span>
-        <span class="entry__sub">Advisor: <a href="https://www.linkedin.com/in/chih-ping-wei-10924a17b/">Prof. Chih-Ping Wei</a>, Business Intelligence Lab</span>
+        <span class="entry__main">Master of Business Administration in Information Management, National Taiwan University</span>
+        <span class="entry__sub">Advisor: <a href="https://www.linkedin.com/in/chih-ping-wei-10924a17b/">Prof. Chih-Ping Wei</a></span>
       </li>
       <li class="entry">
         <span class="entry__when t-value">Sep 2021 – Jun 2025</span>
-        <span class="entry__main">Bachelor of Management in Information Management, National Taiwan University</span>
+        <span class="entry__main">Bachelor of Business Administration in Information Management, National Taiwan University</span>
       </li>
     </ul>
   </section>
@@ -67,8 +67,8 @@ redirect_from:
       <ul class="entries">
         <li class="entry">
           <span class="entry__when t-value">Jun 2026 – Sep 2026</span>
-          <span class="entry__main">Joint research project, Academia Sinica &amp; QMUL Centre for Digital Music</span>
-          <span class="entry__sub">Pitch smoothing with Relative Interval Networks</span>
+          <span class="entry__main">Research Collaborator, Academia Sinica &amp; Centre for Digital Music, Queen Mary University of London</span>
+          <span class="entry__sub">Pitch smoothing with Relative Interval Networks. Under Dr. Li Su and Chin-Yun Yu</span>
         </li>
         <li class="entry">
           <span class="entry__when t-value">Jun 2025 – Aug 2025</span>
@@ -78,7 +78,7 @@ redirect_from:
         <li class="entry">
           <span class="entry__when t-value">Jul 2024 – Jun 2025</span>
           <span class="entry__main">Research Intern, Academia Sinica, Research Center for Information Technology Innovation</span>
-          <span class="entry__sub">Medical chatbot on <a href="https://taide.stpi.niar.org.tw/public/download-model">TAIDE</a> with retrieval over clinical knowledge bases, with Taichung Veterans General Hospital. Mentor: <a href="https://homepage.citi.sinica.edu.tw/pages/chiuhanhsiao/index_zh.html">Dr. Chiuhan Hsiao</a></span>
+          <span class="entry__sub">Clinical RAG chatbot on <a href="https://taide.stpi.niar.org.tw/public/download-model">TAIDE</a>, Taiwan's Traditional Chinese LLM, with Taichung Veterans General Hospital. Mentor: <a href="https://homepage.citi.sinica.edu.tw/pages/chiuhanhsiao/index_zh.html">Dr. Chiu-Han Hsiao</a></span>
         </li>
       </ul>
     </div>
@@ -119,12 +119,12 @@ redirect_from:
       <li class="entry">
         <span class="entry__when t-value">2026</span>
         <span class="entry__main">VerbalSteer: Steering Language Models with Natural Language Descriptions</span>
-        <span class="entry__sub">Maps behavior descriptions to steering vectors via a <a href="https://transformer-circuits.pub/2026/nla/">Natural Language Autoencoder</a>, requiring no labeled exemplars. Course research project, Generative Artificial Intelligence Safety.</span>
+        <span class="entry__sub">Co-implemented a method that builds steering vectors from natural-language behavior descriptions via a <a href="https://transformer-circuits.pub/2026/nla/">Natural Language Autoencoder</a>. Course research project, Generative Artificial Intelligence Safety.</span>
       </li>
       <li class="entry">
         <span class="entry__when t-value">2024</span>
         <span class="entry__main">Poprovise: Pop Music Piano Improvisation</span>
-        <span class="entry__sub">Pop-piano generation with <a href="https://iterative-refinement.github.io/palette/">Palette</a>-style image diffusion on mel spectrograms, alongside teammates' symbolic MIDI modeling with MDLM. Course research project, Deep Learning for Music Analysis and Generation.</span>
+        <span class="entry__sub">Fine-tuned a <a href="https://iterative-refinement.github.io/palette/">Palette</a>-style image diffusion model on mel spectrograms for pop-piano generation. Course research project, Deep Learning for Music Analysis and Generation.</span>
       </li>
     </ul>
   </section>
