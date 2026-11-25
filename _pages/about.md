@@ -23,8 +23,7 @@ redirect_from:
         </ul>
         <ul class="opt-row t-label">
           <li class="opt-label">Contact</li>
-          <li><a href="mailto:codyviridian@gmail.com">Email</a></li>
-          <li><a href="mailto:r14725022@ntu.edu.tw">Email (NTU)</a></li>
+          <li><a href="mailto:r14725022@ntu.edu.tw">Email</a></li>
           <li><a href="https://github.com/chijenpeng" target="_blank" rel="noopener">GitHub</a></li>
           <li><a href="https://www.linkedin.com/in/chijenpeng" target="_blank" rel="noopener">LinkedIn</a></li>
         </ul>
