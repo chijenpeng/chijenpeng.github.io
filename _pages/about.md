@@ -93,8 +93,8 @@ redirect_from:
         </li>
         <li class="entry">
           <span class="entry__when t-value">Oct 2024 – Feb 2026</span>
-          <span class="entry__main">Co-Founder &amp; Chief Information Officer, <a href="https://kardomo.com">Kardomo, Inc.</a></span>
-          <span class="entry__sub">Taiwan's first K-pop social platform (<a href="https://kardomo.com">Kardomo</a>, <a href="https://encoremap.com/">Encore Map</a>). US$100K seed funding, 30,000+ downloads, #2 in Social on Taiwan's App Store (<a href="https://meet.bnext.com.tw/articles/view/52898">report</a>).</span>
+          <span class="entry__main">Co-Founder &amp; Chief Information Officer, Kardomo, Inc.</span>
+          <span class="entry__sub">Kardomo, Taiwan's first K-pop social platform, and <a href="https://encoremap.com/">Encore Map</a>. US$100K seed funding, 30,000+ downloads, #2 in Social on Taiwan's App Store (<a href="https://meet.bnext.com.tw/articles/view/52898">report</a>).</span>
         </li>
       </ul>
     </div>
