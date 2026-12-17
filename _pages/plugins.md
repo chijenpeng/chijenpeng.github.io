@@ -46,12 +46,12 @@ permalink: /plugins/
           <h3 class="t-title">Limiter1</h3>
           <span class="plugin__model t-label">· Mastering limiter</span>
         </div>
-        <p class="plugin__status status t-value">v0.1.1<span class="sep">|</span>AU<span class="sep">|</span>VST3<span class="sep">|</span>macOS universal<span class="sep">|</span>Windows x64</p>
+        <p class="plugin__status status t-value">v0.1.2<span class="sep">|</span>AU<span class="sep">|</span>VST3<span class="sep">|</span>macOS universal<span class="sep">|</span>Windows x64</p>
         <p class="plugin__body">A look-ahead brickwall peak limiter with an output re-quantizer (dither and noise shaping). Inspired by the Waves L1, the limiter we all know and love.</p>
         <ul class="opt-row t-label plugin__actions">
           <li class="opt-label">Download</li>
-          <li><a href="https://github.com/chijenpeng/limiter1/releases/download/v0.1.1/Limiter1-0.1.1-macos-universal.zip">macOS</a></li>
-          <li><a href="https://github.com/chijenpeng/limiter1/releases/download/v0.1.1/Limiter1-0.1.1-windows-x64.zip">Windows</a></li>
+          <li><a href="https://github.com/chijenpeng/limiter1/releases/download/v0.1.2/Limiter1-0.1.2-macos-universal.zip">macOS</a></li>
+          <li><a href="https://github.com/chijenpeng/limiter1/releases/download/v0.1.2/Limiter1-0.1.2-windows-x64.zip">Windows</a></li>
           <li class="rule" aria-hidden="true"></li>
           <li class="opt-label">Source</li>
           <li><a href="https://github.com/chijenpeng/limiter1" target="_blank" rel="noopener">GitHub</a></li>
@@ -68,12 +68,12 @@ permalink: /plugins/
           <h3 class="t-title">Clipper1</h3>
           <span class="plugin__model t-label">· Stereo clipper</span>
         </div>
-        <p class="plugin__status status t-value">v0.1.1<span class="sep">|</span>AU<span class="sep">|</span>VST3<span class="sep">|</span>macOS universal<span class="sep">|</span>Windows x64</p>
+        <p class="plugin__status status t-value">v0.1.2<span class="sep">|</span>AU<span class="sep">|</span>VST3<span class="sep">|</span>macOS universal<span class="sep">|</span>Windows x64</p>
         <p class="plugin__body">A stereo clipper with a soft knee, oversampling and a transfer-curve display. Limiter1's sibling. I love this on drum shells.</p>
         <ul class="opt-row t-label plugin__actions">
           <li class="opt-label">Download</li>
-          <li><a href="https://github.com/chijenpeng/clipper1/releases/download/v0.1.1/Clipper1-0.1.1-macos-universal.zip">macOS</a></li>
-          <li><a href="https://github.com/chijenpeng/clipper1/releases/download/v0.1.1/Clipper1-0.1.1-windows-x64.zip">Windows</a></li>
+          <li><a href="https://github.com/chijenpeng/clipper1/releases/download/v0.1.2/Clipper1-0.1.2-macos-universal.zip">macOS</a></li>
+          <li><a href="https://github.com/chijenpeng/clipper1/releases/download/v0.1.2/Clipper1-0.1.2-windows-x64.zip">Windows</a></li>
           <li class="rule" aria-hidden="true"></li>
           <li class="opt-label">Source</li>
           <li><a href="https://github.com/chijenpeng/clipper1" target="_blank" rel="noopener">GitHub</a></li>
