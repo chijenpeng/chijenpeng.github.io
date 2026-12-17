@@ -36,7 +36,7 @@ redirect_from:
     <h2 class="t-title block__title">Education</h2>
     <ul class="entries">
       <li class="entry">
-        <span class="entry__when t-value">Sep 2025 – Jun 2027<br>(expected)</span>
+        <span class="entry__when t-value">Sep 2025 – Jul 2027<br>(expected)</span>
         <span class="entry__main">Master of Business Administration in Information Management, National Taiwan University</span>
         <span class="entry__sub">Advisor: <a href="https://www.linkedin.com/in/chih-ping-wei-10924a17b/">Prof. Chih-Ping Wei</a></span>
       </li>
